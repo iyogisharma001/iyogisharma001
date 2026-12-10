@@ -19,7 +19,7 @@ I am a B.Tech student in Electronics & Communication Engineering at BIT Mesra, w
 
 ## Experience
 
-**Coding & Mathematics Instructor**, JetLearn · Remote · Jan 2026 – Feb 2026
+**Coding & Mathematics Instructor**, JetLearn · Remote · Jan 2026 – Apr 2026
 
 - Taught programming fundamentals, data structures, and algorithmic problem solving to students in the US and Canada
 - Ran hands-on exercises and live debugging sessions
