@@ -47,9 +47,16 @@ I am a B.Tech student in Electronics & Communication Engineering at BIT Mesra, w
 - Two-time campus gold medallist at BIT Mesra (arm wrestling, 400 m)
 - State-level wrestling and district-level kabaddi competitor
 
-## GitHub Activity
+## Coding Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iyogisharma001&show_icons=true&hide_border=true&theme=default" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iyogisharma001&layout=compact&hide_border=true&theme=default" height="165" alt="Top languages" />
+
+<a href="https://leetcode.com/u/CodeZenith01/">
+  <img src="https://leetcard.jacoblin.cool/CodeZenith01?theme=dark&font=baloo" alt="LeetCode stats for CodeZenith01, including problems solved" />
+</a>
+
+<br />
+
+[GitHub repositories and contribution activity](https://github.com/iyogisharma001)
+
 </div>
