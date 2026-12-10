@@ -7,6 +7,11 @@ Software engineering · Data structures & algorithms · Embedded systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-sharma-597466325/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-CodeZenith01-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/CodeZenith01/)
+[Email](mailto:i.yogisharma5@gmail.com)
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=iyogisharma001&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="GitHub profile views" />
 
 </div>
 
@@ -53,6 +58,12 @@ I am a B.Tech student in Electronics & Communication Engineering at BIT Mesra, w
 
 <a href="https://leetcode.com/u/CodeZenith01/">
   <img src="https://leetcard.jacoblin.cool/CodeZenith01?theme=dark&font=baloo" alt="LeetCode stats for CodeZenith01, including problems solved" />
+</a>
+
+<br />
+
+<a href="https://github.com/iyogisharma001">
+  <img src="https://streak-stats.demolab.com?user=iyogisharma001&theme=dark&hide_border=true" alt="GitHub contribution streak, total contributions, and longest streak" />
 </a>
 
 <br />
