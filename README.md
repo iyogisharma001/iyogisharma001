@@ -7,11 +7,7 @@ Software engineering · Data structures & algorithms · Embedded systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-sharma-597466325/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-CodeZenith01-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/CodeZenith01/)
-[Email](mailto:i.yogisharma5@gmail.com)
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=iyogisharma001&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="GitHub profile views" />
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:i.yogisharma5@gmail.com)
 
 </div>
 
