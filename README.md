@@ -1,69 +1,74 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="A whiteboard headed Yogesh. A nested-loop Two Sum is typed out, circled in red with the note 'O(n²), can you do better?', then rewritten with a hash map and marked O(n).">
+</picture>
 
-# Yogesh Sharma
+I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship, May to July 2027**.
 
-**Electronics & Communication Engineering @ BIT Mesra**<br>
-Software engineering · Data structures & algorithms · Embedded systems
+[Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-sharma-597466325/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-CodeZenith01-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/CodeZenith01/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:i.yogisharma5@gmail.com)
+## Things I've built
 
-</div>
+**[Whiteboard](https://github.com/iyogisharma001/ai-mock-interview-platform)** · [try it](https://ai-mock-interview-platform-neon.vercel.app)<br>
+A voice interviewer that watches you code and cuts in when your approach is too slow. The board above is its job description. 1,137 problems; Python, JavaScript and C++.<br>
+<sub>React, Node.js, Socket.io, Redis, BullMQ, MongoDB, Docker, Gemini</sub>
 
-## About
+**[SWE-Sentinel](https://github.com/iyogisharma001/SWE-Sentinel)**<br>
+Reads a pull request, writes tests for it, and runs them on the code before and after the change. It reports evidence and leaves the decision to a human.<br>
+<sub>Python, FastAPI, LangGraph, Tree-sitter, Docker</sub>
 
-I am a B.Tech student in Electronics & Communication Engineering at BIT Mesra, with a strong foundation in C++ and data structures & algorithms. I build full-stack web applications and machine learning systems from first principles, and I have a background in embedded and hardware systems.
+**[Seatline](https://github.com/iyogisharma001/ticket-booking-engine)**<br>
+A ticket booking engine for the moment everyone clicks the same seat: timed holds, a flash-sale waiting room and payments that are safe to retry.<br>
+<sub>TypeScript, Express, PostgreSQL, Redis, RabbitMQ</sub>
 
-- Solved 500+ problems across LeetCode and GeeksforGeeks (trees, graphs, heaps, dynamic programming)
-- Taught programming and algorithms to students in the US and Canada
+**[ShopSphere](https://github.com/iyogisharma001/mern-ecommerce-backend)** · [visit the store](https://mern-ecommerce-frontend-eight-psi.vercel.app) · [frontend code](https://github.com/iyogisharma001/mern-ecommerce-frontend)<br>
+An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
+<sub>React, TypeScript, Express, MongoDB, Redis, Stripe</sub>
 
-## Experience
+## Interview me
 
-**Coding & Mathematics Instructor**, JetLearn · Remote · Jan 2026 – Apr 2026
+Pick a question. The answers come from the code above.
 
-- Taught programming fundamentals, data structures, and algorithmic problem solving to students in the US and Canada
-- Ran hands-on exercises and live debugging sessions
+<details>
+<summary><b>Two people click the same seat at the same instant. Who gets it?</b></summary>
 
-## Projects
+Whoever gets the lock first. Redis turns the second person away quickly, but PostgreSQL has the final say, and still does if Redis is down: the booking locks the seat rows with `SELECT … FOR UPDATE` and checks their status before writing. Rows are locked in `seat_id` order, so two people picking overlapping seats can't deadlock each other.
 
-| Project | Description | Stack |
-|---|---|---|
-| [AI Mock Interview Platform](https://github.com/iyogisharma001/ai-mock-interview-platform) | Mock interview and coding assessment platform with a voice interviewer, sandboxed code execution, and 1,100+ problems | Full stack, AI |
-| [E-Commerce Platform](https://github.com/iyogisharma001/mern-ecommerce-frontend) | Storefront with a separate [REST API](https://github.com/iyogisharma001/mern-ecommerce-backend): authentication, Stripe payments, and an admin analytics dashboard | React, TypeScript, Redux Toolkit, Node.js, Express, MongoDB, Firebase, Stripe |
-| [Portfolio](https://github.com/iyogisharma001/portfolio) | Personal portfolio site with live GitHub and LeetCode data | Next.js, TypeScript, Prisma, PostgreSQL |
-| [Bank Customer Churn Analysis](https://github.com/iyogisharma001/bank-customer-churn-analysis) | Churn analysis identifying segment drivers, lost balance, and a retention priority list | MySQL, Excel |
-| Autograd Engine | Neural network library built from scratch: reverse-mode automatic differentiation over a dynamic computation graph, backpropagation, MLPs | Python |
+[Read the code](https://github.com/iyogisharma001/ticket-booking-engine/blob/main/src/services/booking.ts)
 
-## Technical Skills
+</details>
 
-- **Languages:** C++, Java, Python, JavaScript, TypeScript, SQL
-- **Frontend:** React, Redux Toolkit, Next.js, HTML, CSS
-- **Backend & Databases:** Node.js, Express, Spring Boot, Hibernate, MongoDB, MySQL, PostgreSQL
-- **Tools & Platforms:** Git, Postman, Firebase, Stripe, Prisma
-- **Core:** Data structures & algorithms, embedded & hardware systems
+<details>
+<summary><b>A customer pays, then closes the tab. Do they still get their order?</b></summary>
 
-## Achievements
+Yes, and only one. An order can be created by the browser or by Stripe's signed webhook, whichever arrives first. A unique index on the payment ID stops the second one, and stock comes down exactly once. The server also works out every price itself, so editing the total in devtools does nothing.
 
-- Two-time campus gold medallist at BIT Mesra (arm wrestling, 400 m)
-- State-level wrestling and district-level kabaddi competitor
+[Read the design notes](https://github.com/iyogisharma001/mern-ecommerce-backend#engineering-highlights)
 
-## Coding Activity
+</details>
 
-<div align="center">
+<details>
+<summary><b>You run code from strangers. What stops them from wrecking the server?</b></summary>
 
-<a href="https://leetcode.com/u/CodeZenith01/">
-  <img src="https://leetcard.jacoblin.cool/CodeZenith01?theme=dark&font=baloo" alt="LeetCode stats for CodeZenith01, including problems solved" />
-</a>
+Every run gets its own Docker container, deleted afterwards. It has no network, 128 MB of memory, half a CPU, a read-only filesystem, no root, and five seconds to live. Expected answers never enter the container, so a submission can't peek at them.
 
-<br />
+[Read the sandbox](https://github.com/iyogisharma001/ai-mock-interview-platform/blob/main/server/src/services/sandboxEngine.js)
 
-<a href="https://github.com/iyogisharma001">
-  <img src="https://streak-stats.demolab.com?user=iyogisharma001&theme=dark&hide_border=true" alt="GitHub contribution streak, total contributions, and longest streak" />
-</a>
+</details>
 
-<br />
+<details>
+<summary><b>An AI wrote the test. Why should anyone trust it?</b></summary>
 
-[GitHub repositories and contribution activity](https://github.com/iyogisharma001)
+By default, nobody should. A generated test counts only if it fails on the old code and passes on the new code. If it passes on both, it proves nothing about the change, and the report says so.
 
-</div>
+[Read how it's classified](https://github.com/iyogisharma001/SWE-Sentinel#evaluation-metrics)
+
+</details>
+
+## Also on the board
+
+- **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
+- **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
+- **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
+- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 1,000+ DSA problems solved, Pupil on Codeforces.
+- **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
