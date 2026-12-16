@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="A whiteboard headed Yogesh. A nested-loop Two Sum is typed out, circled in red with the note 'O(n²), can you do better?', then rewritten with a hash map and marked O(n).">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Yogesh. I build backends and AI tools that expect things to go wrong. Below, a request trace: a seat booking finds Redis unreachable, falls back to a PostgreSQL row lock, and still returns 201.">
 </picture>
 
 I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship, May to July 2027**.
@@ -10,7 +10,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 ## Things I've built
 
 **[Whiteboard](https://github.com/iyogisharma001/ai-mock-interview-platform)** · [try it](https://ai-mock-interview-platform-neon.vercel.app)<br>
-A voice interviewer that watches you code and cuts in when your approach is too slow. The board above is its job description. 1,137 problems; Python, JavaScript and C++.<br>
+A voice interviewer that watches you code and cuts in when your approach is too slow. 1,137 problems; Python, JavaScript and C++.<br>
 <sub>React, Node.js, Socket.io, Redis, BullMQ, MongoDB, Docker, Gemini</sub>
 
 **[SWE-Sentinel](https://github.com/iyogisharma001/SWE-Sentinel)**<br>
@@ -65,7 +65,7 @@ By default, nobody should. A generated test counts only if it fails on the old c
 
 </details>
 
-## Also on the board
+## Also
 
 - **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
 - **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
