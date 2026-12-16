@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Yogesh. I build backends and AI tools that expect things to go wrong. Below, a request trace: a seat booking finds Redis unreachable, falls back to a PostgreSQL row lock, and still returns 201.">
-</picture>
+<img src="assets/banner-wave.svg" width="100%" alt="Yogesh. Backend and AI developer, BIT Mesra, class of 2028.">
 
 I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship, May to July 2027**.
 
