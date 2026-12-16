@@ -2,7 +2,7 @@
 
 I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship, May to July 2027**.
 
-[Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com)
+[Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com) · [Profile views](https://komarev.com/ghpvc/?username=iyogisharma001&style=flat-square&color=brightgreen&label=VISITORS)
 
 ## Things I've built
 
