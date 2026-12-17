@@ -22,50 +22,20 @@ A ticket booking engine for the moment everyone clicks the same seat: timed hold
 An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
 <sub>React, TypeScript, Express, MongoDB, Redis, Stripe</sub>
 
-## Interview me
-
-Pick a question. The answers come from the code above.
-
-<details>
-<summary><b>Two people click the same seat at the same instant. Who gets it?</b></summary>
-
-Whoever gets the lock first. Redis turns the second person away quickly, but PostgreSQL has the final say, and still does if Redis is down: the booking locks the seat rows with `SELECT … FOR UPDATE` and checks their status before writing. Rows are locked in `seat_id` order, so two people picking overlapping seats can't deadlock each other.
-
-[Read the code](https://github.com/iyogisharma001/ticket-booking-engine/blob/main/src/services/booking.ts)
-
-</details>
-
-<details>
-<summary><b>A customer pays, then closes the tab. Do they still get their order?</b></summary>
-
-Yes, and only one. An order can be created by the browser or by Stripe's signed webhook, whichever arrives first. A unique index on the payment ID stops the second one, and stock comes down exactly once. The server also works out every price itself, so editing the total in devtools does nothing.
-
-[Read the design notes](https://github.com/iyogisharma001/mern-ecommerce-backend#engineering-highlights)
-
-</details>
-
-<details>
-<summary><b>You run code from strangers. What stops them from wrecking the server?</b></summary>
-
-Every run gets its own Docker container, deleted afterwards. It has no network, 128 MB of memory, half a CPU, a read-only filesystem, no root, and five seconds to live. Expected answers never enter the container, so a submission can't peek at them.
-
-[Read the sandbox](https://github.com/iyogisharma001/ai-mock-interview-platform/blob/main/server/src/services/sandboxEngine.js)
-
-</details>
-
-<details>
-<summary><b>An AI wrote the test. Why should anyone trust it?</b></summary>
-
-By default, nobody should. A generated test counts only if it fails on the old code and passes on the new code. If it passes on both, it proves nothing about the change, and the report says so.
-
-[Read how it's classified](https://github.com/iyogisharma001/SWE-Sentinel#evaluation-metrics)
-
-</details>
-
 ## Also
 
 - **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
 - **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
-- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 1,000+ DSA problems solved, Pupil on Codeforces.
+- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 600+ DSA problems solved, Pupil on Codeforces.
 - **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
+
+## Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/CodeZenith01/"><img src="https://leetcard.jacoblin.cool/CodeZenith01?theme=dark&font=Fira%20Code" width="60%" alt="LeetCode problems solved, by difficulty"></a>
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=iyogisharma001&show_icons=true&hide_rank=true&hide=issues&hide_border=true&bg_color=0c1a1c&title_color=bef282&icon_color=bef282&text_color=f4f8ee" width="42%" alt="GitHub stars, commits and pull requests">
+  <img src="https://streak-stats.demolab.com?user=iyogisharma001&hide_border=true&background=0C1A1C&ring=BEF282&fire=BEF282&currStreakLabel=BEF282&currStreakNum=F4F8EE&sideNums=F4F8EE&sideLabels=F4F8EE&dates=BFD3C8&stroke=2E7876" width="54%" alt="GitHub contributions and streak">
+</p>
