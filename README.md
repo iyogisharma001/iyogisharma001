@@ -19,7 +19,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <td>React, TypeScript, Express, MongoDB, Redis, Stripe, Firebase. The server sets every price, each payment makes exactly one order, and stock can't go negative</td>
 </tr>
 <tr>
-<td><b>HireSafe</b><br><sub>code private</sub></td>
+<td><b><a href="https://github.com/iyogisharma001/hiresafe">HireSafe</a></b></td>
 <td>Checks a job or internship offer for common scam warning signs aimed at Indian students, and returns a risk level, the lines that caused concern and what to do next</td>
 <td>Next.js, FastAPI, PostgreSQL, Docker. 16 explainable scam rules set the risk level, an LLM step's payment claims are checked against exact quotes, and personal details are masked first</td>
 </tr>
