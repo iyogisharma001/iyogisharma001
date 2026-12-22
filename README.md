@@ -24,7 +24,7 @@ An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
 
 ## Open source
 
-- **[Apache Superset](https://github.com/apache/superset):** made invalid Explore and SQL Lab permalinks return 404 instead of a server error ([#47732](https://github.com/apache/superset/pull/47732), merged). In review: keeping CSV upload column types the same across chunks, so codes like "007" stop turning into 7 ([#48311](https://github.com/apache/superset/pull/48311)).
+- **[Apache Superset](https://github.com/apache/superset):** 3 merged PRs. Invalid Explore and SQL Lab permalinks now return 404 instead of a server error ([#47732](https://github.com/apache/superset/pull/47732)), pivot tables no longer crash on legacy "as Fraction of Total" aggregates ([#48355](https://github.com/apache/superset/pull/48355)), and `df_to_records` got faster by converting data column by column ([#48356](https://github.com/apache/superset/pull/48356)). In review: keeping CSV upload column types the same across chunks, so codes like "007" stop turning into 7 ([#48311](https://github.com/apache/superset/pull/48311)).
 - **[Mifos web app](https://github.com/openMF/web-app):** fixed the Investors page not refreshing after a search ([#4531](https://github.com/openMF/web-app/pull/4531)) and sorting on the loan Charges tab ([#4534](https://github.com/openMF/web-app/pull/4534)), both merged.
 
 ## Also
