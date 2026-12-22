@@ -19,9 +19,9 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <td>React, TypeScript, Express, MongoDB, Redis, Stripe, Firebase. The server sets every price, each payment makes exactly one order, and stock can't go negative</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/iyogisharma001/SWE-Sentinel">SWE-Sentinel</a></b></td>
-<td>Reads a pull request, writes tests for it, and runs them on the code before and after the change. It reports evidence and leaves the decision to a human</td>
-<td>Python, FastAPI, LangGraph, Tree-sitter, Docker</td>
+<td><b>HireSafe</b><br><sub>code private, in progress</sub></td>
+<td>Checks a job or internship offer for common scam warning signs aimed at Indian students, and returns a risk level, the lines that caused concern and what to do next</td>
+<td>Next.js, FastAPI, PostgreSQL, Docker. 16 scam rules, and personal details are masked before any AI step. Chrome extension and investigation agent are next</td>
 </tr>
 <tr>
 <td><b>Seatline</b><br><sub>code private</sub></td>
@@ -54,7 +54,6 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 
 ## Also
 
-- **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
 - **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 600+ DSA problems solved, Pupil on Codeforces.
 - **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
@@ -75,7 +74,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 
 **AI and data**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Tools**
 
