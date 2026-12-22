@@ -1,6 +1,6 @@
 <img src="assets/banner-wave.svg" width="100%" alt="Yogesh. Backend and AI developer, BIT Mesra, class of 2028.">
 
-I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship, May to July 2027**.
+I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship**: in person from May to August 2027, or remote at any other time.
 
 [Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com) · ![Profile views](https://komarev.com/ghpvc/?username=iyogisharma001&style=flat-square&color=brightgreen&label=VISITORS)
 
@@ -22,8 +22,14 @@ A ticket booking engine for the moment everyone clicks the same seat: timed hold
 An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
 <sub>React, TypeScript, Express, MongoDB, Redis, Stripe</sub>
 
+## Open source
+
+- **[Apache Superset](https://github.com/apache/superset):** made invalid Explore and SQL Lab permalinks return 404 instead of a server error ([#47732](https://github.com/apache/superset/pull/47732), merged). In review: keeping CSV upload column types the same across chunks, so codes like "007" stop turning into 7 ([#48311](https://github.com/apache/superset/pull/48311)).
+- **[Mifos web app](https://github.com/openMF/web-app):** fixed the Investors page not refreshing after a search ([#4531](https://github.com/openMF/web-app/pull/4531)) and sorting on the loan Charges tab ([#4534](https://github.com/openMF/web-app/pull/4534)), both merged.
+
 ## Also
 
+- **Working:** data entry intern at Circle Health, since December 2026.
 - **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
 - **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
