@@ -29,7 +29,6 @@ An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
 
 ## Also
 
-- **Working:** data entry intern at Circle Health, since December 2026.
 - **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
 - **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
