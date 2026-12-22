@@ -47,7 +47,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/47732">Return 404 for invalid Explore and SQL Lab permalink keys</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48355">Stop pivot tables crashing on legacy "as Fraction of Total" aggregates</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48356">Convert <code>df_to_records</code> column by column for speed</a></td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48311">Keep CSV upload column types the same across chunks</a></td><td>In review</td></tr>
+<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48311">Keep CSV upload column types the same across chunks</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4531">Refresh the Investors page after a search</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4534">Fix sorting on the loan Charges tab</a></td><td>Merged</td></tr>
 </table>
