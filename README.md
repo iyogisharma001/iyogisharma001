@@ -1,39 +1,85 @@
-<img src="assets/banner-wave.svg" width="100%" alt="Yogesh. Backend and AI developer, BIT Mesra, class of 2028.">
+<img src="assets/banner-wave.svg" width="100%" alt="Hi, I'm Yogesh. Backend and AI developer, BIT Mesra, class of 2028.">
 
 I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server side of things. I'm looking for a **software engineering internship**: in person from May to August 2027, or remote at any other time.
 
 [Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com) · ![Profile views](https://komarev.com/ghpvc/?username=iyogisharma001&style=flat-square&color=brightgreen&label=VISITORS)
 
-## Things I've built
+## Featured Projects
 
-**[Whiteboard](https://github.com/iyogisharma001/ai-mock-interview-platform)** · [try it](https://ai-mock-interview-platform-neon.vercel.app)<br>
-A voice interviewer that watches you code and cuts in when your approach is too slow. 1,137 problems; Python, JavaScript and C++.<br>
-<sub>React, Node.js, Socket.io, Redis, BullMQ, MongoDB, Docker, Gemini</sub>
+<table>
+<tr><th>Project</th><th>Description</th><th>Highlights</th></tr>
+<tr>
+<td><b><a href="https://github.com/iyogisharma001/ai-mock-interview-platform">Whiteboard</a></b><br><sub><a href="https://ai-mock-interview-platform-neon.vercel.app">try it</a></sub></td>
+<td>A voice interviewer that watches you code, cuts in when your approach is too slow, runs your code in a Docker sandbox and writes a feedback report</td>
+<td>React, Node.js, Socket.io, Redis, BullMQ, MongoDB, Docker, Gemini. 1,137 problems in Python, JavaScript and C++</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/iyogisharma001/mern-ecommerce-backend">ShopSphere</a></b><br><sub><a href="https://mern-ecommerce-frontend-eight-psi.vercel.app">visit the store</a> · <a href="https://github.com/iyogisharma001/mern-ecommerce-frontend">frontend</a></sub></td>
+<td>An online store with Stripe checkout, Google sign-in and an admin dashboard with sales analytics</td>
+<td>React, TypeScript, Express, MongoDB, Redis, Stripe, Firebase. The server sets every price, each payment makes exactly one order, and stock can't go negative</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/iyogisharma001/SWE-Sentinel">SWE-Sentinel</a></b></td>
+<td>Reads a pull request, writes tests for it, and runs them on the code before and after the change. It reports evidence and leaves the decision to a human</td>
+<td>Python, FastAPI, LangGraph, Tree-sitter, Docker</td>
+</tr>
+<tr>
+<td><b>Seatline</b><br><sub>code private</sub></td>
+<td>A ticket booking engine for the moment everyone clicks the same seat: timed holds, a flash-sale waiting room and payments that are safe to retry</td>
+<td>TypeScript, Express, PostgreSQL, Redis, RabbitMQ</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/iyogisharma001/portfolio">Developer Portfolio</a></b><br><sub><a href="https://yogesh-sharma-portfolio.vercel.app">visit</a></sub></td>
+<td>My portfolio site, with a working mini terminal, a contact form saved to PostgreSQL and cookie-free page analytics</td>
+<td>Next.js, TypeScript, Prisma, PostgreSQL, Tailwind CSS</td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/iyogisharma001/bank-customer-churn-analysis">Bank Customer Churn Analysis</a></b></td>
+<td>Found which customer groups drove a bank losing a fifth of its customers, and what keeping them would be worth</td>
+<td>MySQL, Excel, scikit-learn. Churn model at 0.864 ROC-AUC</td>
+</tr>
+</table>
 
-**[SWE-Sentinel](https://github.com/iyogisharma001/SWE-Sentinel)**<br>
-Reads a pull request, writes tests for it, and runs them on the code before and after the change. It reports evidence and leaves the decision to a human.<br>
-<sub>Python, FastAPI, LangGraph, Tree-sitter, Docker</sub>
+## Open Source
 
-**[Seatline](https://github.com/iyogisharma001/ticket-booking-engine)**<br>
-A ticket booking engine for the moment everyone clicks the same seat: timed holds, a flash-sale waiting room and payments that are safe to retry.<br>
-<sub>TypeScript, Express, PostgreSQL, Redis, RabbitMQ</sub>
-
-**[ShopSphere](https://github.com/iyogisharma001/mern-ecommerce-backend)** · [visit the store](https://mern-ecommerce-frontend-eight-psi.vercel.app) · [frontend code](https://github.com/iyogisharma001/mern-ecommerce-frontend)<br>
-An online store with Stripe checkout, Google sign-in and an admin dashboard.<br>
-<sub>React, TypeScript, Express, MongoDB, Redis, Stripe</sub>
-
-## Open source
-
-- **[Apache Superset](https://github.com/apache/superset):** 3 merged PRs. Invalid Explore and SQL Lab permalinks now return 404 instead of a server error ([#47732](https://github.com/apache/superset/pull/47732)), pivot tables no longer crash on legacy "as Fraction of Total" aggregates ([#48355](https://github.com/apache/superset/pull/48355)), and `df_to_records` got faster by converting data column by column ([#48356](https://github.com/apache/superset/pull/48356)). In review: keeping CSV upload column types the same across chunks, so codes like "007" stop turning into 7 ([#48311](https://github.com/apache/superset/pull/48311)).
-- **[Mifos web app](https://github.com/openMF/web-app):** fixed the Investors page not refreshing after a search ([#4531](https://github.com/openMF/web-app/pull/4531)) and sorting on the loan Charges tab ([#4534](https://github.com/openMF/web-app/pull/4534)), both merged.
+<table>
+<tr><th>Project</th><th>Contribution</th><th>Status</th></tr>
+<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/47732">Return 404 for invalid Explore and SQL Lab permalink keys</a></td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48355">Stop pivot tables crashing on legacy "as Fraction of Total" aggregates</a></td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48356">Convert <code>df_to_records</code> column by column for speed</a></td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48311">Keep CSV upload column types the same across chunks</a></td><td>In review</td></tr>
+<tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4531">Refresh the Investors page after a search</a></td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4534">Fix sorting on the loan Charges tab</a></td><td>Merged</td></tr>
+</table>
 
 ## Also
 
 - **Building now:** HireSafe, an AI agent and Chrome extension that spots fake job and internship offers aimed at Indian students.
-- **Data:** found where a bank was losing [a fifth of its customers](https://github.com/iyogisharma001/bank-customer-churn-analysis), using SQL and Excel, plus a churn model in Python.
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
 - **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 600+ DSA problems solved, Pupil on Codeforces.
 - **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
+
+## Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Backend and frontend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**AI and data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 ## Stats
 
