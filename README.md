@@ -4,13 +4,6 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 
 [Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com) · ![Profile views](https://komarev.com/ghpvc/?username=iyogisharma001&style=flat-square&color=brightgreen&label=VISITORS)
 
-## Right now
-
-- 🎟️ Just shipped **[Seatline](https://github.com/iyogisharma001/Seatline)**, an event ticketing site. In a load test, 500 buyers raced for 200 seats with zero double-bookings.
-- 🧩 Fixing a bug in the [Mifos web app](https://github.com/openMF/web-app): the Individual Collection Sheet rounds every currency to 2 decimals (WEB-1871).
-- 🌱 Writing a GSoC 2027 proposal for The Mifos Initiative.
-- 🎉 4 pull requests merged into Apache Superset in December 2026.
-
 ## Featured Projects
 
 <table>
