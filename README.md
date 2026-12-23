@@ -4,6 +4,13 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 
 [Portfolio](https://yogesh-sharma-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yogesh-sharma-597466325/) · [LeetCode](https://leetcode.com/u/CodeZenith01/) · [i.yogisharma5@gmail.com](mailto:i.yogisharma5@gmail.com) · ![Profile views](https://komarev.com/ghpvc/?username=iyogisharma001&style=flat-square&color=brightgreen&label=VISITORS)
 
+## Right now
+
+- 🎟️ Just shipped **[Seatline](https://github.com/iyogisharma001/Seatline)**, an event ticketing site. In a load test, 500 buyers raced for 200 seats with zero double-bookings.
+- 🧩 Fixing a bug in the [Mifos web app](https://github.com/openMF/web-app): the Individual Collection Sheet rounds every currency to 2 decimals (WEB-1871).
+- 🌱 Writing a GSoC 2027 proposal for The Mifos Initiative.
+- 🎉 4 pull requests merged into Apache Superset in December 2026.
+
 ## Featured Projects
 
 <table>
@@ -24,9 +31,9 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <td>Next.js, FastAPI, PostgreSQL, Docker. 16 explainable scam rules set the risk level, an LLM step's payment claims are checked against exact quotes, and personal details are masked first</td>
 </tr>
 <tr>
-<td><b>Seatline</b><br><sub>code private</sub></td>
-<td>A ticket booking engine for the moment everyone clicks the same seat: timed holds, a flash-sale waiting room and payments that are safe to retry</td>
-<td>TypeScript, Express, PostgreSQL, Redis, RabbitMQ</td>
+<td><b><a href="https://github.com/iyogisharma001/Seatline">Seatline</a></b></td>
+<td>An event ticketing site where buyers pick seats on a live map, hold them while they pay and get QR tickets, with an admin console for sales and door check-in</td>
+<td>Next.js, TypeScript, PostgreSQL, Redis, Prisma. In a load test, 500 buyers raced for 200 seats with zero double-bookings. 47 tests, CI on Node 22 and 24</td>
 </tr>
 <tr>
 <td><b><a href="https://github.com/iyogisharma001/portfolio">Developer Portfolio</a></b><br><sub><a href="https://yogesh-sharma-portfolio.vercel.app">visit</a></sub></td>
