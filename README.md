@@ -50,6 +50,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <tr><td><a href="https://github.com/apache/superset">Apache Superset</a></td><td><a href="https://github.com/apache/superset/pull/48311">Keep CSV upload column types the same across chunks</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4531">Refresh the Investors page after a search</a></td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4534">Fix sorting on the loan Charges tab</a></td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/openMF/web-app">Mifos web app</a></td><td><a href="https://github.com/openMF/web-app/pull/4777">Round collection sheet totals to the currency's decimal places</a></td><td>Merged</td></tr>
 </table>
 
 ## Also
