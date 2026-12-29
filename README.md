@@ -56,7 +56,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 ## Also
 
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
-- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). Ranked 1,145 of 7,341 (top 16%) in the ICPC 2026 Online Challenge 2 powered by Huawei. 600+ DSA problems solved, Pupil on Codeforces.
+- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). Ranked 1,145 of 7,341 (top 16%) in the ICPC 2026 Online Challenge 2 powered by Huawei. 600+ DSA problems solved, Specialist on Codeforces.
 - **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
 
 ## Tech Stack
