@@ -21,7 +21,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 <tr>
 <td><b><a href="https://github.com/iyogisharma001/hiresafe">HireSafe</a></b><br><sub><a href="https://web-production-e2b94059.up.railway.app">try it</a></sub></td>
 <td>Checks a job or internship offer for common scam warning signs aimed at Indian students, and returns a risk level, the lines that caused concern and what to do next</td>
-<td>Next.js, FastAPI, PostgreSQL, Docker. 16 explainable scam rules set the risk level, an LLM step's payment claims are checked against exact quotes, and personal details are masked first</td>
+<td>Next.js, FastAPI, PostgreSQL, Docker, plus a Chrome extension. 12 fixed rules set the risk level and quote the lines behind it, and detected personal details are masked before anything is saved. An AI reading step is built but stays off until it's tested on real offers</td>
 </tr>
 <tr>
 <td><b><a href="https://github.com/iyogisharma001/Seatline">Seatline</a></b></td>
@@ -56,7 +56,7 @@ I'm an ECE undergrad at BIT Mesra (class of 2028) who ended up on the server sid
 ## Also
 
 - **Learning in public:** working through [autograd, tokenizers and GPT-2](https://github.com/iyogisharma001/neural-networks-gpt2-language-models), one notebook at a time.
-- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). Ranked 1,145 of 7,341 (top 16%) in the ICPC 2026 Online Challenge 2 powered by Huawei. 600+ DSA problems solved, Specialist on Codeforces.
+- **Competing:** finalist at the SEBI Securities Market TechSprint, Global Fintech Fest 2026 (top 150 of 3,000+ registrations). 600+ DSA problems solved, Specialist on Codeforces.
 - **Away from the keyboard:** campus gold in arm wrestling and the 400 m, and state-level wrestling.
 
 ## Tech Stack
